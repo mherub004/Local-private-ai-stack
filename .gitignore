@@ -1,4 +1,29 @@
-```text
-   .DS_Store
-   Thumbs.db
-   *.log
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+private/
+credentials/
+
+# Private keys and cloud credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.azure/
+.gcloud/
+
+# Local runtime data
+.venv/
+venv/
+__pycache__/
